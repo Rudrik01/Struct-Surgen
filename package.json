@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "start": "node init && concurrently \"npm run server\" \"npm run client\"",
     "server": "cd Server && node server.js",
     "client": "cd client && npm start"
   },
